@@ -2,4 +2,4 @@
 - 💡 Domains: Web Technologies, System Design, Advertising, Video
 - 🌐 Experience: Building and maintaining large-scale products with millions of users
 - 💬 Ask me about anything in web
-- 📫 Get in Touch: [LinkedIn](https://www.linkedin.com/in/andreylopatinyar/), 📧 andrey93077@gmail.com
+- 📫 Get in Touch: [LinkedIn](https://www.linkedin.com/in/andreylopatinyar/), 📧 andrei@andreilopatin.com
